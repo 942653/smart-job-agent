@@ -1,0 +1,15 @@
+python-dotenv
+PyMuPDF
+python-docx
+pdfplumber
+pdf2image
+pytesseract
+Pillow
+langchain
+langchain-openai
+langchain-community
+langchain-huggingface
+langchain-chroma
+langchain-text-splitters
+langgraph
+pydantic
